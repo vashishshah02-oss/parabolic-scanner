@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:30:19.427752",
+  "generatedAt": "2026-12-01T10:05:41.086148",
   "totalSignals": 647,
   "summary": {
     "v1:reversing": {
@@ -73,7 +73,7 @@
     "v3:reversing": {
       "t1": {
         "n": 97,
-        "avgReturnPct": 95.51,
+        "avgReturnPct": 95.52,
         "pctNegative": 46.4
       },
       "t3": {
@@ -83,7 +83,7 @@
       },
       "t5": {
         "n": 69,
-        "avgReturnPct": 105.98,
+        "avgReturnPct": NaN,
         "pctNegative": 63.8
       }
     },
@@ -9730,9 +9730,9 @@
       "scannedAt": "2026-11-12T19:44:11.512691+00:00",
       "flagDate": "2026-11-12",
       "returns": {
-        "1": 1860.97,
-        "3": 1908.57,
-        "5": 1851.45
+        "1": 1861.92,
+        "3": 1905.71,
+        "5": NaN
       },
       "pending": []
     },
