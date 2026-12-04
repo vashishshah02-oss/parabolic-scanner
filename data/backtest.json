@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T21:05:57.254372",
-  "totalSignals": 671,
+  "generatedAt": "2026-12-04T10:45:22.534422",
+  "totalSignals": 694,
   "summary": {
     "v1:reversing": {
       "t1": {
@@ -73,7 +73,7 @@
     "v3:reversing": {
       "t1": {
         "n": 100,
-        "avgReturnPct": 94.18,
+        "avgReturnPct": 94.19,
         "pctNegative": 46.0
       },
       "t3": {
@@ -83,24 +83,24 @@
       },
       "t5": {
         "n": 93,
-        "avgReturnPct": 79.22,
+        "avgReturnPct": NaN,
         "pctNegative": 60.2
       }
     },
     "v3:extended": {
       "t1": {
         "n": 283,
-        "avgReturnPct": 449.43,
+        "avgReturnPct": 449.95,
         "pctNegative": 46.6
       },
       "t3": {
-        "n": 279,
-        "avgReturnPct": 451.57,
+        "n": 281,
+        "avgReturnPct": 448.73,
         "pctNegative": 50.2
       },
       "t5": {
-        "n": 254,
-        "avgReturnPct": 348.53,
+        "n": 256,
+        "avgReturnPct": 346.17,
         "pctNegative": 55.5
       }
     },
@@ -6250,14 +6250,11 @@
       "scannedAt": "2026-10-13T15:02:39.547970+00:00",
       "flagDate": "2026-10-13",
       "returns": {
-        "1": 21.31,
-        "3": null,
-        "5": null
+        "1": -18.03,
+        "3": -30.82,
+        "5": -26.8
       },
-      "pending": [
-        3,
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "PFAI",
@@ -9733,9 +9730,9 @@
       "scannedAt": "2026-11-12T19:44:11.512691+00:00",
       "flagDate": "2026-11-12",
       "returns": {
-        "1": 1860.97,
-        "3": 1908.57,
-        "5": 1851.45
+        "1": 1861.92,
+        "3": 1905.71,
+        "5": NaN
       },
       "pending": []
     },
@@ -9973,9 +9970,9 @@
       "scannedAt": "2026-11-12T19:44:11.512691+00:00",
       "flagDate": "2026-11-12",
       "returns": {
-        "1": 9.92,
-        "3": 6.06,
-        "5": -8.34
+        "1": 6.61,
+        "3": 2.86,
+        "5": -11.1
       },
       "pending": []
     },
@@ -10873,14 +10870,11 @@
       "scannedAt": "2026-11-13T19:25:52.112602+00:00",
       "flagDate": "2026-11-13",
       "returns": {
-        "1": -30.6,
-        "3": null,
-        "5": null
+        "1": 159.37,
+        "3": 138.68,
+        "5": 129.08
       },
-      "pending": [
-        3,
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "SSII",
@@ -15768,7 +15762,7 @@
       "returns": {
         "1": -7.49,
         "3": -8.77,
-        "5": -7.86
+        "5": -5.67
       },
       "pending": []
     },
@@ -15798,7 +15792,7 @@
       "returns": {
         "1": 7.42,
         "3": 33.96,
-        "5": 38.97
+        "5": 32.7
       },
       "pending": []
     },
@@ -15948,7 +15942,7 @@
       "returns": {
         "1": -15.22,
         "3": 46.01,
-        "5": 12.5
+        "5": 11.96
       },
       "pending": []
     },
@@ -15978,7 +15972,7 @@
       "returns": {
         "1": 33.59,
         "3": 1.68,
-        "5": -8.27
+        "5": -8.24
       },
       "pending": []
     },
@@ -16008,7 +16002,7 @@
       "returns": {
         "1": 295.1,
         "3": 71.57,
-        "5": 60.39
+        "5": 60.29
       },
       "pending": []
     },
@@ -16038,7 +16032,7 @@
       "returns": {
         "1": 29.63,
         "3": 7.41,
-        "5": 10.22
+        "5": 11.11
       },
       "pending": []
     },
@@ -16518,7 +16512,7 @@
       "returns": {
         "1": -7.49,
         "3": -8.77,
-        "5": -7.86
+        "5": -5.67
       },
       "pending": []
     },
@@ -16548,7 +16542,7 @@
       "returns": {
         "1": 7.42,
         "3": 33.96,
-        "5": 38.97
+        "5": 32.7
       },
       "pending": []
     },
@@ -16698,7 +16692,7 @@
       "returns": {
         "1": -15.22,
         "3": 46.01,
-        "5": 12.5
+        "5": 11.96
       },
       "pending": []
     },
@@ -16728,7 +16722,7 @@
       "returns": {
         "1": 33.59,
         "3": 1.68,
-        "5": -8.27
+        "5": -8.24
       },
       "pending": []
     },
@@ -16758,7 +16752,7 @@
       "returns": {
         "1": 295.1,
         "3": 71.57,
-        "5": 60.39
+        "5": 60.29
       },
       "pending": []
     },
@@ -16788,7 +16782,7 @@
       "returns": {
         "1": 29.63,
         "3": 7.41,
-        "5": 10.22
+        "5": 11.11
       },
       "pending": []
     },
@@ -17819,7 +17813,7 @@
       "flagDate": "2026-11-30",
       "returns": {
         "1": 17.05,
-        "3": -8.41,
+        "3": -7.95,
         "5": null
       },
       "pending": [
@@ -17915,7 +17909,7 @@
       "flagDate": "2026-11-30",
       "returns": {
         "1": -11.11,
-        "3": -8.89,
+        "3": -8.83,
         "5": null
       },
       "pending": [
@@ -17979,7 +17973,7 @@
       "flagDate": "2026-11-30",
       "returns": {
         "1": 21.21,
-        "3": 7.58,
+        "3": 6.82,
         "5": null
       },
       "pending": [
@@ -18043,7 +18037,7 @@
       "flagDate": "2026-11-30",
       "returns": {
         "1": 20.77,
-        "3": -12.83,
+        "3": -12.56,
         "5": null
       },
       "pending": [
@@ -18107,7 +18101,7 @@
       "flagDate": "2026-11-30",
       "returns": {
         "1": 26.46,
-        "3": 19.96,
+        "3": 19.97,
         "5": null
       },
       "pending": [
@@ -18171,7 +18165,7 @@
       "flagDate": "2026-11-30",
       "returns": {
         "1": 32.71,
-        "3": 23.26,
+        "3": 23.29,
         "5": null
       },
       "pending": [
@@ -18267,7 +18261,7 @@
       "flagDate": "2026-11-30",
       "returns": {
         "1": 72.22,
-        "3": 32.69,
+        "3": 32.05,
         "5": null
       },
       "pending": [
@@ -18429,7 +18423,7 @@
       "scannedAt": "2026-12-02T10:30:47.009512+00:00",
       "flagDate": "2026-12-02",
       "returns": {
-        "1": -13.05,
+        "1": -13.02,
         "3": null,
         "5": null
       },
@@ -18462,7 +18456,7 @@
       "scannedAt": "2026-12-02T10:30:47.009512+00:00",
       "flagDate": "2026-12-02",
       "returns": {
-        "1": 13.68,
+        "1": 13.64,
         "3": null,
         "5": null
       },
@@ -18495,7 +18489,7 @@
       "scannedAt": "2026-12-02T10:30:47.009512+00:00",
       "flagDate": "2026-12-02",
       "returns": {
-        "1": -6.51,
+        "1": -6.57,
         "3": null,
         "5": null
       },
@@ -19105,6 +19099,788 @@
       "dayStreak": 1,
       "scannedAt": "2026-12-03T14:49:20.627361+00:00",
       "flagDate": "2026-12-03",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "QXL",
+      "name": "Quantum X Labs Inc",
+      "sector": "Technology",
+      "price": 4.17,
+      "dayHigh": 6.8,
+      "dayLow": 3.5701,
+      "volume": 124082700,
+      "avgVolume": 5940800,
+      "volRatio": 20.9,
+      "offHighPct": -38.7,
+      "changePct": 108.5,
+      "gaveBackPct": 54.8,
+      "ema9": 4.2049,
+      "ema20": 4.1939,
+      "emaTrend": "mixed",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:59:00+00:00",
+      "stage": "reversing",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "CCTG",
+      "name": "CCSC Technology International Holdings Ltd",
+      "sector": "Industrials",
+      "price": 12.31,
+      "dayHigh": 16.0,
+      "dayLow": 7.12,
+      "volume": 20370300,
+      "avgVolume": 982404,
+      "volRatio": 20.7,
+      "offHighPct": -23.1,
+      "changePct": 146.0,
+      "gaveBackPct": 33.6,
+      "ema9": 11.3378,
+      "ema20": 11.4533,
+      "emaTrend": "mixed",
+      "closeBelowEma9": false,
+      "lastBarAt": "2026-12-04T00:59:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "GIXI",
+      "name": "Gix Internet Ltd",
+      "sector": "Technology",
+      "price": 4.1,
+      "dayHigh": 5.95,
+      "dayLow": 3.46,
+      "volume": 15746400,
+      "avgVolume": 764171,
+      "volRatio": 20.6,
+      "offHighPct": -31.1,
+      "changePct": 32.7,
+      "gaveBackPct": 64.7,
+      "ema9": 3.7114,
+      "ema20": 3.7264,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:59:00+00:00",
+      "stage": "reversing",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "AUID",
+      "name": "authID Inc",
+      "sector": "Technology",
+      "price": 0.424,
+      "dayHigh": 0.57,
+      "dayLow": 0.205,
+      "volume": 423997300,
+      "avgVolume": 20901980,
+      "volRatio": 20.3,
+      "offHighPct": -25.6,
+      "changePct": 160.1,
+      "gaveBackPct": 35.9,
+      "ema9": 0.3851,
+      "ema20": 0.3812,
+      "emaTrend": "mixed",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:59:00+00:00",
+      "stage": "reversing",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "QCLS",
+      "name": "Q/C Technologies Inc",
+      "sector": "Technology",
+      "price": 0.455,
+      "dayHigh": 0.506,
+      "dayLow": 0.34,
+      "volume": 65659600,
+      "avgVolume": 3506814,
+      "volRatio": 18.7,
+      "offHighPct": -10.1,
+      "changePct": 58.5,
+      "gaveBackPct": 23.3,
+      "ema9": 0.4278,
+      "ema20": 0.4312,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:59:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "WQEY",
+      "name": "WISeQey Corp",
+      "sector": "Technology",
+      "price": 11.0,
+      "dayHigh": 13.2,
+      "dayLow": 8.62,
+      "volume": 1649200,
+      "avgVolume": 120628,
+      "volRatio": 13.7,
+      "offHighPct": -16.7,
+      "changePct": 49.5,
+      "gaveBackPct": 37.7,
+      "ema9": 11.5552,
+      "ema20": 11.5396,
+      "emaTrend": "mixed",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:57:00+00:00",
+      "stage": "reversing",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "FGL",
+      "name": "Founder Group Ltd",
+      "sector": "Industrials",
+      "price": 1.17,
+      "dayHigh": 1.47,
+      "dayLow": 0.922,
+      "volume": 174916600,
+      "avgVolume": 14905961,
+      "volRatio": 11.7,
+      "offHighPct": -20.4,
+      "changePct": 122.4,
+      "gaveBackPct": 31.8,
+      "ema9": 1.2492,
+      "ema20": 1.23,
+      "emaTrend": "bull",
+      "closeBelowEma9": false,
+      "lastBarAt": "2026-12-04T00:59:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "LINK",
+      "name": "Interlink Electronics",
+      "sector": "Technology",
+      "price": 4.165,
+      "dayHigh": 4.59,
+      "dayLow": 3.44,
+      "volume": 600800,
+      "avgVolume": 55052,
+      "volRatio": 10.9,
+      "offHighPct": -9.3,
+      "changePct": 44.6,
+      "gaveBackPct": 24.9,
+      "ema9": 4.2087,
+      "ema20": 4.2113,
+      "emaTrend": "mixed",
+      "closeBelowEma9": false,
+      "lastBarAt": "2026-12-04T00:56:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "ARQQ",
+      "name": "Arqit Quantum Inc",
+      "sector": "Technology",
+      "price": 26.05,
+      "dayHigh": 30.01,
+      "dayLow": 21.65,
+      "volume": 8814200,
+      "avgVolume": 964138,
+      "volRatio": 9.1,
+      "offHighPct": -13.2,
+      "changePct": 39.1,
+      "gaveBackPct": 35.1,
+      "ema9": 26.1242,
+      "ema20": 26.2224,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:58:00+00:00",
+      "stage": "reversing",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "CISO",
+      "name": "CISO Global Inc",
+      "sector": "Technology",
+      "price": 0.154,
+      "dayHigh": 0.166,
+      "dayLow": 0.136,
+      "volume": 9328100,
+      "avgVolume": 1078233,
+      "volRatio": 8.7,
+      "offHighPct": -7.2,
+      "changePct": 14.9,
+      "gaveBackPct": 37.5,
+      "ema9": 0.1498,
+      "ema20": 0.1504,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:58:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "LBGJ",
+      "name": "Li Bang International Corp Inc",
+      "sector": "Industrials",
+      "price": 2.18,
+      "dayHigh": 2.29,
+      "dayLow": 1.75,
+      "volume": 2313100,
+      "avgVolume": 301223,
+      "volRatio": 7.7,
+      "offHighPct": -4.8,
+      "changePct": 21.1,
+      "gaveBackPct": 22.4,
+      "ema9": 2.1803,
+      "ema20": 2.2058,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:46:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "SLGB",
+      "name": "Smart Logistics Global Ltd",
+      "sector": "Industrials",
+      "price": 0.209,
+      "dayHigh": 0.225,
+      "dayLow": 0.17,
+      "volume": 43715900,
+      "avgVolume": 6363976,
+      "volRatio": 6.9,
+      "offHighPct": -7.1,
+      "changePct": 38.4,
+      "gaveBackPct": 21.6,
+      "ema9": 0.1882,
+      "ema20": 0.1896,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:59:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "WIMI",
+      "name": "Wimi Hologram Cloud Inc",
+      "sector": "Communication Services",
+      "price": 0.492,
+      "dayHigh": 0.55,
+      "dayLow": 0.417,
+      "volume": 1054200,
+      "avgVolume": 225466,
+      "volRatio": 4.7,
+      "offHighPct": -10.5,
+      "changePct": 18.0,
+      "gaveBackPct": 43.6,
+      "ema9": 0.4896,
+      "ema20": 0.4888,
+      "emaTrend": "bull",
+      "closeBelowEma9": false,
+      "lastBarAt": "2026-12-04T00:55:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "FTHM",
+      "name": "Fathom Holdings Inc",
+      "sector": "Real Estate",
+      "price": 0.067,
+      "dayHigh": 0.072,
+      "dayLow": 0.05,
+      "volume": 14666400,
+      "avgVolume": 3269614,
+      "volRatio": 4.5,
+      "offHighPct": -6.9,
+      "changePct": 17.5,
+      "gaveBackPct": 33.3,
+      "ema9": 0.0652,
+      "ema20": 0.0655,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:59:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "SILC",
+      "name": "Silicom Ltd",
+      "sector": "Technology",
+      "price": 38.0,
+      "dayHigh": 39.18,
+      "dayLow": 34.61,
+      "volume": 1207200,
+      "avgVolume": 267900,
+      "volRatio": 4.5,
+      "offHighPct": -3.0,
+      "changePct": 15.2,
+      "gaveBackPct": 19.1,
+      "ema9": 41.4519,
+      "ema20": 41.479,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:51:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "IDAI",
+      "name": "T Stamp Inc",
+      "sector": "Technology",
+      "price": 2.93,
+      "dayHigh": 3.17,
+      "dayLow": 2.459,
+      "volume": 135700,
+      "avgVolume": 31109,
+      "volRatio": 4.4,
+      "offHighPct": -7.6,
+      "changePct": 16.7,
+      "gaveBackPct": 36.4,
+      "ema9": 3.0169,
+      "ema20": 3.0397,
+      "emaTrend": "mixed",
+      "closeBelowEma9": false,
+      "lastBarAt": "2026-12-03T22:41:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "MLGO",
+      "name": "MicroAlgo Inc",
+      "sector": "Technology",
+      "price": 2.3,
+      "dayHigh": 2.5,
+      "dayLow": 2.0,
+      "volume": 179200,
+      "avgVolume": 48938,
+      "volRatio": 3.7,
+      "offHighPct": -8.0,
+      "changePct": 17.9,
+      "gaveBackPct": 36.4,
+      "ema9": 2.273,
+      "ema20": 2.2743,
+      "emaTrend": "mixed",
+      "closeBelowEma9": false,
+      "lastBarAt": "2026-12-04T00:49:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "QNT",
+      "name": "Quantinuum Inc",
+      "sector": "Technology",
+      "price": 56.15,
+      "dayHigh": 57.23,
+      "dayLow": 46.9,
+      "volume": 12191500,
+      "avgVolume": 3405590,
+      "volRatio": 3.6,
+      "offHighPct": -1.9,
+      "changePct": 27.6,
+      "gaveBackPct": 8.2,
+      "ema9": 56.2588,
+      "ema20": 56.073,
+      "emaTrend": "mixed",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:58:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "BIAF",
+      "name": "BioAffinity Technologies Inc",
+      "sector": "Healthcare",
+      "price": 2.5,
+      "dayHigh": 3.24,
+      "dayLow": 2.301,
+      "volume": 10630500,
+      "avgVolume": 3184161,
+      "volRatio": 3.3,
+      "offHighPct": -22.8,
+      "changePct": 15.7,
+      "gaveBackPct": 68.5,
+      "ema9": 2.4026,
+      "ema20": 2.3986,
+      "emaTrend": "bull",
+      "closeBelowEma9": false,
+      "lastBarAt": "2026-12-04T00:59:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "HMR",
+      "name": "Heidmar Maritime Holdings Corp",
+      "sector": "Industrials",
+      "price": 1.89,
+      "dayHigh": 1.95,
+      "dayLow": 1.64,
+      "volume": 913700,
+      "avgVolume": 285204,
+      "volRatio": 3.2,
+      "offHighPct": -3.1,
+      "changePct": 16.7,
+      "gaveBackPct": 18.2,
+      "ema9": 1.8821,
+      "ema20": 1.8782,
+      "emaTrend": "bull",
+      "closeBelowEma9": false,
+      "lastBarAt": "2026-12-03T21:24:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "CYAB",
+      "name": "Cyabra Inc",
+      "sector": "Technology",
+      "price": 2.11,
+      "dayHigh": 2.39,
+      "dayLow": 1.51,
+      "volume": 3793500,
+      "avgVolume": 1759890,
+      "volRatio": 2.2,
+      "offHighPct": -11.7,
+      "changePct": 42.6,
+      "gaveBackPct": 30.8,
+      "ema9": 2.0801,
+      "ema20": 2.0836,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:58:00+00:00",
+      "stage": "reversing",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "SMX",
+      "name": "SMX (Security Matters) Plc",
+      "sector": "Industrials",
+      "price": 4.66,
+      "dayHigh": 5.27,
+      "dayLow": 3.62,
+      "volume": 6509400,
+      "avgVolume": 3828945,
+      "volRatio": 1.7,
+      "offHighPct": -11.6,
+      "changePct": 33.5,
+      "gaveBackPct": 34.3,
+      "ema9": 4.7477,
+      "ema20": 4.7241,
+      "emaTrend": "bull",
+      "closeBelowEma9": false,
+      "lastBarAt": "2026-12-04T00:59:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 2,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "CHSN",
+      "name": "Chanson International Holding",
+      "sector": "Consumer Cyclical",
+      "price": 5.49,
+      "dayHigh": 7.32,
+      "dayLow": 3.91,
+      "volume": 868100,
+      "avgVolume": 70304042,
+      "volRatio": 0.0,
+      "offHighPct": -25.0,
+      "changePct": 13976.9,
+      "gaveBackPct": 25.1,
+      "ema9": 4.552,
+      "ema20": 4.785,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-04T00:59:00+00:00",
+      "stage": "reversing",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-04T08:43:23.359987+00:00",
+      "flagDate": "2026-12-04",
       "returns": {
         "1": null,
         "3": null,
