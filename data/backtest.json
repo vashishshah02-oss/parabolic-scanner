@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T02:36:24.774398",
-  "totalSignals": 708,
+  "generatedAt": "2026-12-05T03:00:11.742475",
+  "totalSignals": 711,
   "summary": {
     "v1:reversing": {
       "t1": {
@@ -20299,6 +20299,108 @@
       "stageRule": "v3",
       "dayStreak": 1,
       "scannedAt": "2026-12-04T20:33:45.852756+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "VAI",
+      "name": "Valor Energy Inc",
+      "sector": "Industrials",
+      "price": 3.42,
+      "dayHigh": 4.0,
+      "dayLow": 2.48,
+      "volume": 359000,
+      "avgVolume": 106052,
+      "volRatio": 3.4,
+      "offHighPct": -14.5,
+      "changePct": 34.4,
+      "gaveBackPct": 39.9,
+      "ema9": 3.0723,
+      "ema20": 3.1762,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-05T00:50:00+00:00",
+      "stage": "reversing",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-05T02:41:16.905826+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "JDZG",
+      "name": "Jiade Ltd",
+      "sector": "Consumer Defensive",
+      "price": 0.101,
+      "dayHigh": 0.106,
+      "dayLow": 0.081,
+      "volume": 57393400,
+      "avgVolume": 19960738,
+      "volRatio": 2.9,
+      "offHighPct": -4.7,
+      "changePct": 20.2,
+      "gaveBackPct": 22.7,
+      "ema9": 0.0908,
+      "ema20": 0.0933,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-05T00:59:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-05T02:41:16.905826+00:00",
+      "flagDate": "2026-12-04",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "TMS",
+      "name": "Teamshares Inc",
+      "sector": "Financial",
+      "price": 4.33,
+      "dayHigh": 5.0,
+      "dayLow": 3.48,
+      "volume": 454400,
+      "avgVolume": 185204,
+      "volRatio": 2.5,
+      "offHighPct": -13.4,
+      "changePct": 18.3,
+      "gaveBackPct": 50.0,
+      "ema9": 4.2976,
+      "ema20": 4.288,
+      "emaTrend": "bull",
+      "closeBelowEma9": false,
+      "lastBarAt": "2026-12-04T21:00:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-05T02:41:16.905826+00:00",
       "flagDate": "2026-12-04",
       "returns": {
         "1": null,
