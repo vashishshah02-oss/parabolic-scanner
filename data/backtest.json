@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T11:21:42.667949",
-  "totalSignals": 789,
+  "generatedAt": "2026-12-15T15:04:20.646345",
+  "totalSignals": 792,
   "summary": {
     "v1:reversing": {
       "t1": {
@@ -22,35 +22,35 @@
     "v1:extended": {
       "t1": {
         "n": 25,
-        "avgReturnPct": 109.84,
-        "pctNegative": 56.0
+        "avgReturnPct": 140.79,
+        "pctNegative": 52.0
       },
       "t3": {
         "n": 24,
-        "avgReturnPct": 109.38,
-        "pctNegative": 58.3
+        "avgReturnPct": 139.99,
+        "pctNegative": 54.2
       },
       "t5": {
         "n": 24,
-        "avgReturnPct": 106.89,
-        "pctNegative": 54.2
+        "avgReturnPct": 138.4,
+        "pctNegative": 50.0
       }
     },
     "v2:extended": {
       "t1": {
         "n": 122,
-        "avgReturnPct": 3184.9,
-        "pctNegative": 56.6
+        "avgReturnPct": 3188.25,
+        "pctNegative": 55.7
       },
       "t3": {
         "n": 121,
-        "avgReturnPct": 2791.6,
-        "pctNegative": 61.2
+        "avgReturnPct": 2794.22,
+        "pctNegative": 60.3
       },
       "t5": {
         "n": 121,
-        "avgReturnPct": 3018.63,
-        "pctNegative": 66.1
+        "avgReturnPct": 3021.11,
+        "pctNegative": 65.3
       }
     },
     "v2:reversing": {
@@ -72,53 +72,53 @@
     },
     "v3:reversing": {
       "t1": {
-        "n": 127,
-        "avgReturnPct": 358.53,
-        "pctNegative": 52.0
+        "n": 133,
+        "avgReturnPct": 358.43,
+        "pctNegative": 52.6
       },
       "t3": {
-        "n": 123,
+        "n": 127,
         "avgReturnPct": NaN,
-        "pctNegative": 61.0
+        "pctNegative": 61.4
       },
       "t5": {
-        "n": 116,
-        "avgReturnPct": NaN,
-        "pctNegative": 62.9
+        "n": 123,
+        "avgReturnPct": 136.54,
+        "pctNegative": 62.6
       }
     },
     "v3:extended": {
       "t1": {
-        "n": 363,
-        "avgReturnPct": 476.65,
-        "pctNegative": 49.6
+        "n": 376,
+        "avgReturnPct": 479.03,
+        "pctNegative": 49.7
       },
       "t3": {
-        "n": 347,
-        "avgReturnPct": 427.61,
-        "pctNegative": 51.6
+        "n": 363,
+        "avgReturnPct": 414.6,
+        "pctNegative": 51.0
       },
       "t5": {
-        "n": 323,
-        "avgReturnPct": 336.27,
-        "pctNegative": 56.0
+        "n": 344,
+        "avgReturnPct": 321.8,
+        "pctNegative": 54.1
       }
     },
     "v3:faded": {
       "t1": {
         "n": 37,
-        "avgReturnPct": 377.78,
+        "avgReturnPct": 437.76,
         "pctNegative": 16.2
       },
       "t3": {
         "n": 37,
-        "avgReturnPct": 268.49,
-        "pctNegative": 32.4
+        "avgReturnPct": 315.52,
+        "pctNegative": 29.7
       },
       "t5": {
-        "n": 27,
-        "avgReturnPct": 350.32,
-        "pctNegative": 37.0
+        "n": 37,
+        "avgReturnPct": 291.47,
+        "pctNegative": 37.8
       }
     }
   },
@@ -4387,9 +4387,9 @@
       "gaveBackPct": 5.3,
       "stageRule": "v2",
       "returns": {
-        "1": -27.42,
-        "3": -43.55,
-        "5": -46.77
+        "1": 380.67,
+        "3": 273.85,
+        "5": 252.49
       },
       "pending": []
     },
@@ -6075,9 +6075,9 @@
       "scannedAt": "2026-10-12T15:42:08.290164+00:00",
       "flagDate": "2026-10-12",
       "returns": {
-        "1": -3.28,
-        "3": -8.2,
-        "5": -5.46
+        "1": 770.49,
+        "3": 726.23,
+        "5": 750.82
       },
       "pending": []
     },
@@ -8833,9 +8833,9 @@
       "scannedAt": "2026-11-11T19:26:01.225662+00:00",
       "flagDate": "2026-11-11",
       "returns": {
-        "1": -4.11,
-        "3": -26.24,
-        "5": -31.09
+        "1": 2297.26,
+        "3": 1744.05,
+        "5": 1622.87
       },
       "pending": []
     },
@@ -9133,9 +9133,9 @@
       "scannedAt": "2026-11-11T19:26:01.225662+00:00",
       "flagDate": "2026-11-11",
       "returns": {
-        "1": 16.84,
-        "3": -46.74,
-        "5": -45.02
+        "1": 673.76,
+        "3": 252.75,
+        "5": 264.12
       },
       "pending": []
     },
@@ -9733,9 +9733,9 @@
       "scannedAt": "2026-11-12T19:44:11.512691+00:00",
       "flagDate": "2026-11-12",
       "returns": {
-        "1": 1861.92,
-        "3": 1905.71,
-        "5": NaN
+        "1": 1860.97,
+        "3": 1908.57,
+        "5": 1851.45
       },
       "pending": []
     },
@@ -9915,9 +9915,9 @@
       "scannedAt": "2026-11-12T19:44:11.512691+00:00",
       "flagDate": "2026-11-12",
       "returns": {
-        "1": -38.95,
-        "3": -34.14,
-        "5": -47.59
+        "1": 1426.36,
+        "3": 1546.62,
+        "5": 1210.13
       },
       "pending": []
     },
@@ -10275,9 +10275,9 @@
       "scannedAt": "2026-11-13T00:43:17.712156+00:00",
       "flagDate": "2026-11-12",
       "returns": {
-        "1": -53.25,
-        "3": -50.33,
-        "5": -53.25
+        "1": 209.6,
+        "3": 228.95,
+        "5": 209.6
       },
       "pending": []
     },
@@ -17777,9 +17777,9 @@
       "scannedAt": "2026-12-01T01:34:04.937585+00:00",
       "flagDate": "2026-11-30",
       "returns": {
-        "1": 17.05,
-        "3": -7.95,
-        "5": -34.09
+        "1": 2236.36,
+        "3": 1731.82,
+        "5": 1220.45
       },
       "pending": []
     },
@@ -20174,11 +20174,9 @@
       "returns": {
         "1": -31.32,
         "3": -22.96,
-        "5": null
+        "5": -31.58
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "IZM",
@@ -20206,11 +20204,9 @@
       "returns": {
         "1": 85.64,
         "3": 67.08,
-        "5": null
+        "5": 192.47
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "XBP",
@@ -20238,11 +20234,9 @@
       "returns": {
         "1": 26.03,
         "3": 21.17,
-        "5": null
+        "5": 20.68
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "LCU",
@@ -20270,11 +20264,9 @@
       "returns": {
         "1": 2.03,
         "3": -1.86,
-        "5": null
+        "5": 8.28
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "ALPS",
@@ -20302,11 +20294,9 @@
       "returns": {
         "1": 67.4,
         "3": 64.0,
-        "5": null
+        "5": 54.2
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "NORD",
@@ -20334,11 +20324,9 @@
       "returns": {
         "1": 25.78,
         "3": 22.66,
-        "5": null
+        "5": 18.75
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "ELRY",
@@ -20366,11 +20354,9 @@
       "returns": {
         "1": 31.54,
         "3": -5.13,
-        "5": null
+        "5": -8.97
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "JLHL",
@@ -20398,11 +20384,9 @@
       "returns": {
         "1": 118.48,
         "3": 121.67,
-        "5": null
+        "5": 129.0
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "WFF",
@@ -20430,11 +20414,9 @@
       "returns": {
         "1": -73.43,
         "3": -88.81,
-        "5": null
+        "5": -91.19
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "MWG",
@@ -20462,11 +20444,9 @@
       "returns": {
         "1": 58.39,
         "3": 55.17,
-        "5": null
+        "5": 55.17
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "CHGA",
@@ -20494,11 +20474,9 @@
       "returns": {
         "1": 99.68,
         "3": 33.55,
-        "5": null
+        "5": 56.55
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "AMOD",
@@ -20526,11 +20504,9 @@
       "returns": {
         "1": 9.72,
         "3": -20.83,
-        "5": null
+        "5": -27.78
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "FVN",
@@ -20558,11 +20534,9 @@
       "returns": {
         "1": -42.16,
         "3": -31.29,
-        "5": null
+        "5": -30.48
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "UPLD",
@@ -20590,11 +20564,9 @@
       "returns": {
         "1": 18.64,
         "3": -26.36,
-        "5": null
+        "5": -41.02
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "ICCM",
@@ -20622,11 +20594,9 @@
       "returns": {
         "1": 20.0,
         "3": 11.58,
-        "5": null
+        "5": -17.89
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "WVVI",
@@ -20654,11 +20624,9 @@
       "returns": {
         "1": 12.87,
         "3": 15.2,
-        "5": null
+        "5": 19.88
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "POAS",
@@ -20686,11 +20654,9 @@
       "returns": {
         "1": 65.07,
         "3": 31.51,
-        "5": null
+        "5": 10.96
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "MYND",
@@ -20718,11 +20684,9 @@
       "returns": {
         "1": -6.88,
         "3": -11.93,
-        "5": null
+        "5": -13.3
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "MYSE",
@@ -20750,11 +20714,9 @@
       "returns": {
         "1": -10.45,
         "3": -50.37,
-        "5": null
+        "5": -54.84
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "LANV",
@@ -20782,11 +20744,9 @@
       "returns": {
         "1": -1.31,
         "3": 17.95,
-        "5": null
+        "5": 31.33
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "CRE",
@@ -20814,11 +20774,9 @@
       "returns": {
         "1": -14.46,
         "3": -18.37,
-        "5": null
+        "5": -18.37
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "FAMI",
@@ -20846,11 +20804,9 @@
       "returns": {
         "1": 493.51,
         "3": -39.33,
-        "5": null
+        "5": -34.5
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "RPGL",
@@ -20878,11 +20834,9 @@
       "returns": {
         "1": 12.57,
         "3": 30.14,
-        "5": null
+        "5": 137.84
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "AUID",
@@ -20910,11 +20864,9 @@
       "returns": {
         "1": 9.36,
         "3": -0.68,
-        "5": null
+        "5": 7.85
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "CUPR",
@@ -20942,11 +20894,9 @@
       "returns": {
         "1": -20.48,
         "3": -26.83,
-        "5": null
+        "5": -26.8
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "ENLV",
@@ -20974,11 +20924,9 @@
       "returns": {
         "1": -22.37,
         "3": -55.07,
-        "5": null
+        "5": -59.87
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "PETS",
@@ -21006,11 +20954,9 @@
       "returns": {
         "1": -5.75,
         "3": 8.91,
-        "5": null
+        "5": 1.04
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "NTHI",
@@ -21038,11 +20984,9 @@
       "returns": {
         "1": 5.43,
         "3": 48.87,
-        "5": null
+        "5": 42.53
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "LUNG",
@@ -21070,11 +21014,9 @@
       "returns": {
         "1": -13.74,
         "3": -17.25,
-        "5": null
+        "5": -8.77
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "TROO",
@@ -21102,11 +21044,9 @@
       "returns": {
         "1": 24.38,
         "3": 25.62,
-        "5": null
+        "5": 58.75
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "GSIT",
@@ -21134,11 +21074,9 @@
       "returns": {
         "1": -1.25,
         "3": -3.43,
-        "5": null
+        "5": -3.43
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "CETY",
@@ -21198,11 +21136,9 @@
       "returns": {
         "1": -20.0,
         "3": -21.83,
-        "5": null
+        "5": -27.52
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "FRHC",
@@ -21230,11 +21166,9 @@
       "returns": {
         "1": 3.82,
         "3": 6.76,
-        "5": null
+        "5": 4.58
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "CIGL",
@@ -21262,11 +21196,9 @@
       "returns": {
         "1": -18.06,
         "3": -4.75,
-        "5": null
+        "5": -21.09
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "ALPS",
@@ -21294,11 +21226,9 @@
       "returns": {
         "1": -0.88,
         "3": -8.88,
-        "5": null
+        "5": 3.7
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "SMX",
@@ -21326,11 +21256,9 @@
       "returns": {
         "1": 13.64,
         "3": -11.52,
-        "5": null
+        "5": -13.64
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "RAYA",
@@ -21358,11 +21286,9 @@
       "returns": {
         "1": 4.48,
         "3": 7.46,
-        "5": null
+        "5": 1.0
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "RMSG",
@@ -21390,11 +21316,9 @@
       "returns": {
         "1": -4.74,
         "3": 36.32,
-        "5": null
+        "5": 4.32
       },
-      "pending": [
-        5
-      ]
+      "pending": []
     },
     {
       "ticker": "XHG",
@@ -21421,11 +21345,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -63.38,
-        "3": null,
+        "3": -73.36,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21454,11 +21377,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -9.65,
-        "3": null,
+        "3": -4.39,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21487,11 +21409,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -31.72,
-        "3": null,
+        "3": -26.21,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21520,11 +21441,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": 1.16,
-        "3": null,
+        "3": 0.58,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21553,11 +21473,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -0.0,
-        "3": null,
+        "3": -0.0,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21586,11 +21505,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": 3.2,
-        "3": null,
+        "3": -0.06,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21619,11 +21537,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -0.93,
-        "3": null,
+        "3": -23.77,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21652,11 +21569,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": 3.17,
-        "3": null,
+        "3": -4.76,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21685,11 +21601,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -87.56,
-        "3": null,
+        "3": -87.56,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21718,11 +21633,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -0.15,
-        "3": null,
+        "3": -7.02,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21751,11 +21665,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": 114.45,
-        "3": null,
+        "3": 61.07,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21784,11 +21697,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -3.71,
-        "3": null,
+        "3": 0.93,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21817,11 +21729,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": 0.15,
-        "3": null,
+        "3": -3.99,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21850,11 +21761,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -10.78,
-        "3": null,
+        "3": -11.52,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21883,11 +21793,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -4.71,
-        "3": null,
+        "3": -13.47,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21916,11 +21825,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -3.21,
-        "3": null,
+        "3": -8.56,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21949,11 +21857,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -6.35,
-        "3": null,
+        "3": 5.29,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -21982,11 +21889,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": 2.01,
-        "3": null,
+        "3": 27.64,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -22015,11 +21921,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -10.41,
-        "3": null,
+        "3": 9.56,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -22048,11 +21953,10 @@
       "flagDate": "2026-12-09",
       "returns": {
         "1": -7.39,
-        "3": null,
+        "3": -16.26,
         "5": null
       },
       "pending": [
-        3,
         5
       ]
     },
@@ -22080,12 +21984,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": 25.81,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22114,12 +22017,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": -34.43,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22148,12 +22050,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": -17.24,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22182,12 +22083,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": -33.42,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22216,12 +22116,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": -46.15,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22250,12 +22149,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": -12.31,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22284,12 +22182,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": 23.04,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22318,12 +22215,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": -38.73,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22352,12 +22248,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": -31.75,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22386,12 +22281,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": -57.75,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22420,12 +22314,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": -24.89,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22454,12 +22347,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": 4801.96,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22488,12 +22380,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": 37.43,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22522,12 +22413,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": -5.02,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22556,12 +22446,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": 6.54,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22590,12 +22479,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": -7.69,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22624,12 +22512,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": -1.52,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22658,12 +22545,11 @@
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
       "returns": {
-        "1": null,
+        "1": -7.37,
         "3": null,
         "5": null
       },
       "pending": [
-        1,
         3,
         5
       ]
@@ -22691,6 +22577,107 @@
       "dayStreak": 1,
       "scannedAt": "2026-12-11T05:36:42.474626+00:00",
       "flagDate": "2026-12-11",
+      "returns": {
+        "1": -32.65,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "SPWH",
+      "name": "Sportsman's Warehouse Holdings Inc",
+      "sector": "Consumer Cyclical",
+      "price": 1.39,
+      "dayHigh": 1.49,
+      "dayLow": 1.345,
+      "volume": 4222400,
+      "avgVolume": 664540,
+      "volRatio": 6.4,
+      "offHighPct": -6.7,
+      "changePct": -0.7,
+      "gaveBackPct": 111.1,
+      "ema9": 2.7825,
+      "ema20": 2.7848,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-15T09:50:42+00:00",
+      "stage": "faded",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-15T09:51:37.986867+00:00",
+      "flagDate": "2026-12-15",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "GMEX",
+      "name": "GMEX Robotics Corp",
+      "sector": "Technology",
+      "price": 1.06,
+      "dayHigh": 1.13,
+      "dayLow": 1.06,
+      "volume": 38500,
+      "avgVolume": 760802,
+      "volRatio": 0.1,
+      "offHighPct": -6.2,
+      "changePct": -2.8,
+      "gaveBackPct": 175.0,
+      "ema9": 1.2571,
+      "ema20": 1.2825,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-15T09:50:00+00:00",
+      "stage": "faded",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-15T09:51:37.986867+00:00",
+      "flagDate": "2026-12-15",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "DCX",
+      "name": "Digital Currency X Technology Inc",
+      "sector": "Consumer Cyclical",
+      "price": 0.17,
+      "dayHigh": 0.18,
+      "dayLow": 0.163,
+      "volume": 249500,
+      "avgVolume": 6354500,
+      "volRatio": 0.0,
+      "offHighPct": -5.6,
+      "changePct": -2.9,
+      "gaveBackPct": 200.0,
+      "ema9": 0.2298,
+      "ema20": 0.2238,
+      "emaTrend": "bull",
+      "closeBelowEma9": false,
+      "lastBarAt": "2026-12-15T09:50:00+00:00",
+      "stage": "faded",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-15T09:51:37.986867+00:00",
+      "flagDate": "2026-12-15",
       "returns": {
         "1": null,
         "3": null,
