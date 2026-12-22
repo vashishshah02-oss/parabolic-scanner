@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T02:19:21.304853",
-  "totalSignals": 930,
+  "generatedAt": "2026-12-22T02:49:16.137624",
+  "totalSignals": 932,
   "summary": {
     "v1:reversing": {
       "t1": {
@@ -39,64 +39,64 @@
     "v2:extended": {
       "t1": {
         "n": 122,
-        "avgReturnPct": 3515.75,
-        "pctNegative": 54.9
+        "avgReturnPct": 3572.84,
+        "pctNegative": 54.1
       },
       "t3": {
         "n": 118,
-        "avgReturnPct": 2858.34,
-        "pctNegative": 59.3
+        "avgReturnPct": 2919.07,
+        "pctNegative": 58.5
       },
       "t5": {
         "n": 118,
-        "avgReturnPct": 3091.75,
-        "pctNegative": 63.6
+        "avgReturnPct": 3149.68,
+        "pctNegative": 62.7
       }
     },
     "v2:reversing": {
       "t1": {
         "n": 80,
-        "avgReturnPct": 4617.05,
-        "pctNegative": 53.8
+        "avgReturnPct": 4641.99,
+        "pctNegative": 52.5
       },
       "t3": {
         "n": 75,
-        "avgReturnPct": 4577.71,
-        "pctNegative": 60.0
+        "avgReturnPct": 4605.13,
+        "pctNegative": 58.7
       },
       "t5": {
         "n": 75,
-        "avgReturnPct": 3382.81,
-        "pctNegative": 62.7
+        "avgReturnPct": 3406.46,
+        "pctNegative": 61.3
       }
     },
     "v3:reversing": {
       "t1": {
         "n": 149,
-        "avgReturnPct": NaN,
-        "pctNegative": 49.0
+        "avgReturnPct": 342.6,
+        "pctNegative": 51.0
       },
       "t3": {
-        "n": 131,
+        "n": 130,
         "avgReturnPct": NaN,
-        "pctNegative": 61.1
+        "pctNegative": 61.5
       },
       "t5": {
-        "n": 127,
-        "avgReturnPct": 129.14,
-        "pctNegative": 65.4
+        "n": 126,
+        "avgReturnPct": 128.8,
+        "pctNegative": 65.1
       }
     },
     "v3:extended": {
       "t1": {
         "n": 455,
-        "avgReturnPct": NaN,
-        "pctNegative": 45.7
+        "avgReturnPct": 410.5,
+        "pctNegative": 47.9
       },
       "t3": {
         "n": 392,
-        "avgReturnPct": NaN,
-        "pctNegative": 48.0
+        "avgReturnPct": 406.52,
+        "pctNegative": 50.5
       },
       "t5": {
         "n": 370,
@@ -107,17 +107,17 @@
     "v3:faded": {
       "t1": {
         "n": 52,
-        "avgReturnPct": 329.6,
-        "pctNegative": 13.5
+        "avgReturnPct": 336.33,
+        "pctNegative": 11.5
       },
       "t3": {
         "n": 52,
-        "avgReturnPct": NaN,
-        "pctNegative": 21.2
+        "avgReturnPct": 246.16,
+        "pctNegative": 23.1
       },
       "t5": {
         "n": 37,
-        "avgReturnPct": 293.55,
+        "avgReturnPct": 303.78,
         "pctNegative": 37.8
       }
     }
@@ -3780,9 +3780,9 @@
       "gaveBackPct": 19.6,
       "stageRule": "v2",
       "returns": {
-        "1": 12.99,
-        "3": 44.53,
-        "5": 48.93
+        "1": 2724.82,
+        "3": 3513.14,
+        "5": 3623.36
       },
       "pending": []
     },
@@ -5064,9 +5064,9 @@
       "gaveBackPct": 32.4,
       "stageRule": "v2",
       "returns": {
-        "1": -16.86,
-        "3": -14.33,
-        "5": -26.1
+        "1": 1978.43,
+        "3": 2041.84,
+        "5": 1747.5
       },
       "pending": []
     },
@@ -5367,9 +5367,9 @@
       "gaveBackPct": 23.4,
       "stageRule": "v2",
       "returns": {
-        "1": -13.19,
-        "3": -24.53,
-        "5": -33.43
+        "1": 4240.7,
+        "3": 3673.25,
+        "5": 3228.65
       },
       "pending": []
     },
@@ -6154,9 +6154,9 @@
       "scannedAt": "2026-10-12T21:07:17.863489+00:00",
       "flagDate": "2026-10-12",
       "returns": {
-        "1": -22.03,
-        "3": -32.74,
-        "5": -29.99
+        "1": 1849.33,
+        "3": 1581.44,
+        "5": 1650.23
       },
       "pending": []
     },
@@ -9766,11 +9766,14 @@
       "scannedAt": "2026-11-12T19:44:11.512691+00:00",
       "flagDate": "2026-11-12",
       "returns": {
-        "1": 1860.97,
-        "3": 1908.57,
-        "5": 1851.45
+        "1": 1232.7,
+        "3": null,
+        "5": null
       },
-      "pending": []
+      "pending": [
+        3,
+        5
+      ]
     },
     {
       "ticker": "PARA",
@@ -17908,9 +17911,9 @@
       "scannedAt": "2026-12-01T01:34:04.937585+00:00",
       "flagDate": "2026-11-30",
       "returns": {
-        "1": -11.11,
-        "3": -8.83,
-        "5": -14.53
+        "1": 433.33,
+        "3": 447.01,
+        "5": 412.82
       },
       "pending": []
     },
@@ -18298,9 +18301,9 @@
       "scannedAt": "2026-12-02T10:30:47.009512+00:00",
       "flagDate": "2026-12-02",
       "returns": {
-        "1": 185.29,
-        "3": 88.19,
-        "5": 47.15
+        "1": 90.77,
+        "3": 25.84,
+        "5": -1.6
       },
       "pending": []
     },
@@ -22662,7 +22665,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 14.13,
-        "3": NaN,
+        "3": 9.78,
         "5": null
       },
       "pending": [
@@ -22694,7 +22697,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 87.77,
-        "3": NaN,
+        "3": 87.05,
         "5": null
       },
       "pending": [
@@ -22726,7 +22729,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 18.0,
-        "3": NaN,
+        "3": 25.67,
         "5": null
       },
       "pending": [
@@ -22758,7 +22761,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": -14.96,
-        "3": NaN,
+        "3": -35.04,
         "5": null
       },
       "pending": [
@@ -22790,7 +22793,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": -1.06,
-        "3": NaN,
+        "3": -19.81,
         "5": null
       },
       "pending": [
@@ -22822,7 +22825,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 41.78,
-        "3": NaN,
+        "3": 11.81,
         "5": null
       },
       "pending": [
@@ -22854,7 +22857,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 34.49,
-        "3": NaN,
+        "3": 32.22,
         "5": null
       },
       "pending": [
@@ -22886,7 +22889,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 33.73,
-        "3": NaN,
+        "3": 52.75,
         "5": null
       },
       "pending": [
@@ -22918,7 +22921,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 14.06,
-        "3": NaN,
+        "3": 14.06,
         "5": null
       },
       "pending": [
@@ -22950,7 +22953,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": -0.0,
-        "3": NaN,
+        "3": -0.0,
         "5": null
       },
       "pending": [
@@ -22982,7 +22985,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": -12.73,
-        "3": NaN,
+        "3": -6.89,
         "5": null
       },
       "pending": [
@@ -23014,7 +23017,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 58.67,
-        "3": NaN,
+        "3": 40.0,
         "5": null
       },
       "pending": [
@@ -23046,7 +23049,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 5.37,
-        "3": NaN,
+        "3": 7.38,
         "5": null
       },
       "pending": [
@@ -23078,7 +23081,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 11.95,
-        "3": NaN,
+        "3": 9.76,
         "5": null
       },
       "pending": [
@@ -23110,7 +23113,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 1.27,
-        "3": NaN,
+        "3": -4.2,
         "5": null
       },
       "pending": [
@@ -23142,7 +23145,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 18.42,
-        "3": NaN,
+        "3": 15.41,
         "5": null
       },
       "pending": [
@@ -23174,7 +23177,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 10.34,
-        "3": NaN,
+        "3": 48.28,
         "5": null
       },
       "pending": [
@@ -23206,7 +23209,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 38.89,
-        "3": NaN,
+        "3": 23.81,
         "5": null
       },
       "pending": [
@@ -23238,7 +23241,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 48.8,
-        "3": NaN,
+        "3": 26.51,
         "5": null
       },
       "pending": [
@@ -23270,7 +23273,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 38.4,
-        "3": NaN,
+        "3": 39.24,
         "5": null
       },
       "pending": [
@@ -23302,7 +23305,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 41.67,
-        "3": NaN,
+        "3": 10.42,
         "5": null
       },
       "pending": [
@@ -23334,7 +23337,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": -7.24,
-        "3": NaN,
+        "3": -14.39,
         "5": null
       },
       "pending": [
@@ -23366,7 +23369,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 52.6,
-        "3": NaN,
+        "3": 52.02,
         "5": null
       },
       "pending": [
@@ -23398,7 +23401,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": -31.48,
-        "3": NaN,
+        "3": -19.65,
         "5": null
       },
       "pending": [
@@ -23429,8 +23432,8 @@
       "scannedAt": "2026-12-16T20:55:24.824749+00:00",
       "flagDate": "2026-12-16",
       "returns": {
-        "1": -35.4,
-        "3": NaN,
+        "1": 1514.9,
+        "3": 1170.43,
         "5": null
       },
       "pending": [
@@ -23462,7 +23465,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 10.74,
-        "3": NaN,
+        "3": 6.71,
         "5": null
       },
       "pending": [
@@ -23494,7 +23497,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 17.58,
-        "3": NaN,
+        "3": 77.51,
         "5": null
       },
       "pending": [
@@ -23526,7 +23529,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": -6.2,
-        "3": NaN,
+        "3": -32.75,
         "5": null
       },
       "pending": [
@@ -23558,7 +23561,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": -12.1,
-        "3": NaN,
+        "3": -31.09,
         "5": null
       },
       "pending": [
@@ -23590,7 +23593,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": -46.64,
-        "3": NaN,
+        "3": -11.07,
         "5": null
       },
       "pending": [
@@ -23622,7 +23625,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 0.0,
-        "3": NaN,
+        "3": -8.08,
         "5": null
       },
       "pending": [
@@ -23654,7 +23657,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": -5.08,
-        "3": NaN,
+        "3": 0.34,
         "5": null
       },
       "pending": [
@@ -23686,7 +23689,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 53.01,
-        "3": NaN,
+        "3": 37.54,
         "5": null
       },
       "pending": [
@@ -23718,7 +23721,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": -14.8,
-        "3": NaN,
+        "3": -19.97,
         "5": null
       },
       "pending": [
@@ -23750,7 +23753,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 0.8,
-        "3": NaN,
+        "3": -13.95,
         "5": null
       },
       "pending": [
@@ -23782,7 +23785,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 6.17,
-        "3": NaN,
+        "3": -4.45,
         "5": null
       },
       "pending": [
@@ -23814,7 +23817,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 21.51,
-        "3": NaN,
+        "3": 22.67,
         "5": null
       },
       "pending": [
@@ -23846,7 +23849,7 @@
       "flagDate": "2026-12-16",
       "returns": {
         "1": 62.04,
-        "3": NaN,
+        "3": 74.45,
         "5": null
       },
       "pending": [
@@ -25296,7 +25299,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -16.59,
         "3": null,
         "5": null
       },
@@ -25329,7 +25332,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -3.63,
         "3": null,
         "5": null
       },
@@ -25362,7 +25365,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -42.05,
         "3": null,
         "5": null
       },
@@ -25395,7 +25398,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -2.34,
         "3": null,
         "5": null
       },
@@ -25428,7 +25431,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -76.82,
         "3": null,
         "5": null
       },
@@ -25461,7 +25464,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -14.67,
         "3": null,
         "5": null
       },
@@ -25494,7 +25497,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -17.13,
         "3": null,
         "5": null
       },
@@ -25527,7 +25530,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -51.97,
         "3": null,
         "5": null
       },
@@ -25560,7 +25563,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": 10.46,
         "3": null,
         "5": null
       },
@@ -25593,7 +25596,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": 13.69,
         "3": null,
         "5": null
       },
@@ -25626,7 +25629,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": 6.0,
         "3": null,
         "5": null
       },
@@ -25659,7 +25662,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": 58.21,
         "3": null,
         "5": null
       },
@@ -25692,7 +25695,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -28.6,
         "3": null,
         "5": null
       },
@@ -25725,7 +25728,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -7.07,
         "3": null,
         "5": null
       },
@@ -25758,7 +25761,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -24.1,
         "3": null,
         "5": null
       },
@@ -25791,7 +25794,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -12.53,
         "3": null,
         "5": null
       },
@@ -25824,7 +25827,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": 5.6,
         "3": null,
         "5": null
       },
@@ -25857,7 +25860,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": 3.44,
         "3": null,
         "5": null
       },
@@ -25890,7 +25893,7 @@
       "scannedAt": "2026-12-18T17:33:09.020587+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": 5.15,
         "3": null,
         "5": null
       },
@@ -25923,7 +25926,7 @@
       "scannedAt": "2026-12-18T21:18:56.872144+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -32.89,
         "3": null,
         "5": null
       },
@@ -25956,7 +25959,7 @@
       "scannedAt": "2026-12-18T21:18:56.872144+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": 6.17,
         "3": null,
         "5": null
       },
@@ -25989,7 +25992,7 @@
       "scannedAt": "2026-12-18T21:18:56.872144+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": 0.86,
         "3": null,
         "5": null
       },
@@ -26022,7 +26025,7 @@
       "scannedAt": "2026-12-18T21:18:56.872144+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -7.15,
         "3": null,
         "5": null
       },
@@ -26055,7 +26058,7 @@
       "scannedAt": "2026-12-18T21:18:56.872144+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": 1.91,
         "3": null,
         "5": null
       },
@@ -26088,7 +26091,7 @@
       "scannedAt": "2026-12-18T21:18:56.872144+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": -10.96,
         "3": null,
         "5": null
       },
@@ -26121,7 +26124,7 @@
       "scannedAt": "2026-12-19T00:50:08.488066+00:00",
       "flagDate": "2026-12-18",
       "returns": {
-        "1": NaN,
+        "1": 15.87,
         "3": null,
         "5": null
       },
@@ -27172,6 +27175,74 @@
       "stageRule": "v3",
       "dayStreak": 1,
       "scannedAt": "2026-12-21T20:56:48.331495+00:00",
+      "flagDate": "2026-12-21",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "IPDN",
+      "name": "Professional Diversity Network Inc",
+      "sector": "Industrials",
+      "price": 1.06,
+      "dayHigh": 1.57,
+      "dayLow": 0.9,
+      "volume": 13546900,
+      "avgVolume": 763600,
+      "volRatio": 17.7,
+      "offHighPct": -32.5,
+      "changePct": 19.1,
+      "gaveBackPct": 75.0,
+      "ema9": 0.8153,
+      "ema20": 0.841,
+      "emaTrend": "bear",
+      "closeBelowEma9": true,
+      "lastBarAt": "2026-12-22T00:59:00+00:00",
+      "stage": "reversing",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-22T02:37:19.792117+00:00",
+      "flagDate": "2026-12-21",
+      "returns": {
+        "1": null,
+        "3": null,
+        "5": null
+      },
+      "pending": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "ticker": "OPXS",
+      "name": "Optex Systems Holdings Inc",
+      "sector": "Industrials",
+      "price": 7.62,
+      "dayHigh": 7.62,
+      "dayLow": 6.59,
+      "volume": 178500,
+      "avgVolume": 49780,
+      "volRatio": 3.6,
+      "offHighPct": 0.0,
+      "changePct": 16.0,
+      "gaveBackPct": 0.0,
+      "ema9": 7.4754,
+      "ema20": 7.3919,
+      "emaTrend": "bull",
+      "closeBelowEma9": false,
+      "lastBarAt": "2026-12-21T21:02:00+00:00",
+      "stage": "extended",
+      "stageRule": "v3",
+      "dayStreak": 1,
+      "scannedAt": "2026-12-22T02:37:19.792117+00:00",
       "flagDate": "2026-12-21",
       "returns": {
         "1": null,
